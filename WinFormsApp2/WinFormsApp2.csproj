@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net9.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <None Remove="Images\photo_2024-05-14_04-06-05.jpg" />
+      <Content Include="Images\photo_2024-05-14_04-06-05.jpg">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </Content>
+      <None Remove="Images\bf2e4f729bbbbaf91c2bd3fbca6ae741.jpg" />
+      <Content Include="Images\bf2e4f729bbbbaf91c2bd3fbca6ae741.jpg">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </Content>
+      <None Remove="Images\50254a10877530e3e5dec0d0d08661c0.jpg" />
+      <Content Include="Images\50254a10877530e3e5dec0d0d08661c0.jpg">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </Content>
+      <None Remove="Images\7edb16a6e1fd3b7dc3f1f58955993048.jpg" />
+      <Content Include="Images\7edb16a6e1fd3b7dc3f1f58955993048.jpg">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </Content>
+    </ItemGroup>
+
+</Project>
